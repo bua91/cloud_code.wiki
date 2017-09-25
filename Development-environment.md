@@ -12,7 +12,7 @@ To begin, you will need to download both git and ant as well as the standard Jav
 
 You most likely already have this, but in case you do not and want to get started you will need to clone the repository:
 
-    git clone https://github.com/jbsouthe/cloudComputing.git
+    git clone git@github.com:bua91/cloud_code.git
 
 This will create a local copy of files at the most current level.
 
